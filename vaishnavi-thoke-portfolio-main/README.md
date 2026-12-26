@@ -1,6 +1,6 @@
-# Pallavi Jaiswal Portfolio
+# Diveshri Jivtode Portfolio
 
-Personal portfolio website for Pallavi Jaiswal, a Fourth Year B.Tech student at G.H. Raisoni University, Amravati.
+Personal portfolio website for Diveshri Jivtode, a First Year B.Tech student at JD College of Engineering and Management.
 
 This project was built with [Lovable](https://lovable.dev).
 

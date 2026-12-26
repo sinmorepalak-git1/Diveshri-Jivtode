@@ -182,101 +182,97 @@ export interface StudentProfile {
 }
 
 export const student: StudentProfile = {
-  fullName: "Pallavi Jaiswal",
-  displayName: "Pallavi Jaiswal",
-  brandName: "Pallavi",
-  initials: "PJ",
-  email: "jaiswalpallavi338@gmail.com",
-  phone: "+91 7054048404",
-  whatsappNumber: "917054048404",
-  college: "G.H. Raisoni University, Amravati",
+  fullName: "Diveshri Jivtode",
+  displayName: "Diveshri Jivtode",
+  brandName: "Diveshri",
+  initials: "DJ",
+  email: "diveshrijivtode02@gmail.com",
+  phone: "+91 8080486620",
+  whatsappNumber: "918080486620",
+  college: "JD College of Engineering and Management",
   collegeShort: "",
   degree: "Bachelor of Technology",
   degreeShort: "B.Tech",
   branch: "",
-  academicYear: "Fourth Year",
-  division: "B",
-  educationWatermark: "04",
+  academicYear: "First Year",
+  division: "C",
+  educationWatermark: "01",
 
-  // Replace these placeholder URLs with the student's actual social profile URLs.
-  socials: [
-    { label: "LinkedIn", href: "https://www.linkedin.com/", icon: "Linkedin" },
-    { label: "Instagram", href: "https://www.instagram.com/", icon: "Instagram" },
-  ],
+  socials: [],
 
   hero: {
     eyebrow: "Welcome to my portfolio",
     greeting: "Hi, I'm",
-    nameFirst: "Pallavi",
-    nameHighlight: "Jaiswal",
+    nameFirst: "Diveshri",
+    nameHighlight: "Jivtode",
     roles: [
-      "Digital Marketing Enthusiast",
-      "Content Creator",
-      "Social Media Enthusiast",
-      "Creative Professional",
+      "Web Development Enthusiast",
+      "Artificial Intelligence Enthusiast",
+      "Data Analytics Explorer",
+      "Technology Learner",
     ],
     description:
-      "I'm Pallavi Jaiswal, a fourth-year B.Tech student at G.H. Raisoni University, Amravati. I'm passionate about digital marketing and social media content creation. I enjoy exploring creative ideas, developing marketing skills, and creating engaging digital experiences.",
-    primaryCtaLabel: "Explore My Skills",
+      "I'm Diveshri Jivtode, a first-year B.Tech student at JD College of Engineering and Management. I'm interested in Web Development, Artificial Intelligence, and Data Analytics with Python. I enjoy exploring new technologies, gaining practical knowledge, and continuously developing my technical skills.",
+    primaryCtaLabel: "Explore My Interests",
     secondaryCtaLabel: "Let's Connect",
-    codeTag: "< creating />",
+    codeTag: "< learning />",
     chipLabel: "B.TECH STUDENT",
     topCard: {
-      title: "Creative mindset",
-      subtitle: "Exploring digital trends daily",
+      title: "Curious learner",
+      subtitle: "Exploring new technologies daily",
       icon: "Sparkles",
     },
     bottomCard: {
       title: "Focused on",
-      subtitle: "Marketing · Content Creation",
+      subtitle: "Web Dev · AI · Data Analytics",
       icon: "Compass",
     },
   },
 
   about: {
     eyebrow: "A little about me",
-    headingLine1: "Creativity Meets",
-    headingHighlight: "Digital Innovation",
+    headingLine1: "Curiosity Meets",
+    headingHighlight: "Modern Technology",
     description:
-      "I'm currently pursuing my fourth year of B.Tech at G.H. Raisoni University, Amravati. I have a strong interest in digital marketing and social media content creation. I enjoy exploring digital trends, developing creative strategies, and continuously learning new skills.",
+      "I'm currently pursuing my first year of B.Tech at JD College of Engineering and Management. I'm deeply curious about technology, web development, artificial intelligence, and data analytics with Python. With a strong willingness to learn, I'm focused on building practical technical skills and growing step by step.",
     educationKicker: "Where I am now",
     focusKicker: "What drives me",
-    focusTitle: "Digital Marketing & Content",
-    focusMain: "Creative Professional",
+    focusTitle: "Web, AI & Data Analytics",
+    focusMain: "Technology Learner",
     focusCopy:
-      "Exploring digital trends, creative strategies, and engaging social media content creation.",
-    quote: "Great digital experiences begin with curiosity, creativity, and clear storytelling.",
+      "Exploring web development, artificial intelligence, and data analytics with Python to gain practical knowledge and continuously develop my skills.",
+    quote:
+      "Every strong technical foundation begins with curiosity, consistent effort, and a willingness to learn.",
   },
 
   skillsSection: {
-    eyebrow: "What I focus on",
-    headingStart: "Skills &",
-    headingHighlight: "Interests.",
+    eyebrow: "What I'm exploring",
+    headingStart: "Areas of",
+    headingHighlight: "Interest & Learning.",
     description:
-      "Areas I actively explore across digital marketing and social media content creation.",
-    footnote: "Core areas of interest and learning — continuously growing with practice.",
+      "Core domains I'm actively exploring and learning about as a first-year B.Tech student — areas of growing interest rather than claimed professional expertise.",
+    footnote:
+      "Areas of interest and ongoing learning — continuously building practical knowledge over time.",
   },
 
   skills: [
     {
-      title: "Digital Marketing",
+      title: "Web Development",
       accent: "violet",
-      icon: "Megaphone",
-      items: [
-        { label: "Digital Marketing", icon: "TrendingUp" },
-        { label: "Social Media Marketing", icon: "Share2" },
-        { label: "Digital Promotion", icon: "Sparkles" },
-      ],
+      icon: "Code2",
+      items: [{ label: "Web Development", icon: "Globe" }],
     },
     {
-      title: "Content Creation",
+      title: "Artificial Intelligence",
+      accent: "blue",
+      icon: "Brain",
+      items: [{ label: "Artificial Intelligence", icon: "Sparkles" }],
+    },
+    {
+      title: "Data Analytics",
       accent: "cyan",
-      icon: "Video",
-      items: [
-        { label: "Social Media Content Creation", icon: "Share2" },
-        { label: "Creative Content Ideas", icon: "Lightbulb" },
-        { label: "Digital Storytelling", icon: "PenLine" },
-      ],
+      icon: "BarChart3",
+      items: [{ label: "Data Analytics with Python", icon: "Database" }],
     },
   ],
 
@@ -304,21 +300,15 @@ export const student: StudentProfile = {
     headingStart: "My Learning",
     headingHighlight: "Journey.",
     description:
-      "Focused launchpad programs supporting my growth in digital marketing and content creation.",
+      "Guided program supporting my curiosity and practical growth in technology.",
     footnote:
-      "Each program reflects a learning path I am exploring to strengthen my creative and marketing foundation.",
+      "Currently focused on building a solid foundation through structured learning and hands-on exploration.",
   },
   launchpads: [
     {
-      title: "Digital Marketing Launchpad",
-      category: "Marketing",
-      icon: "Megaphone",
-      accent: "violet",
-    },
-    {
-      title: "Content Creation Launchpad",
-      category: "Media",
-      icon: "Video",
+      title: "Webtor Launchpad",
+      category: "Learning Program",
+      icon: "Rocket",
       accent: "cyan",
     },
   ],
@@ -328,15 +318,15 @@ export const student: StudentProfile = {
     headingStart: "Growing with",
     headingHighlight: "every semester.",
     description:
-      "Bachelor of Technology (B.Tech) at G.H. Raisoni University, Amravati. Fourth Year, Division B, combining academic learning with a passion for digital marketing and creative content.",
+      "Bachelor of Technology (B.Tech) at JD College of Engineering and Management. First Year, Division C, building strong fundamentals while exploring web development, artificial intelligence, and data analytics with Python.",
   },
 
   contactSection: {
     eyebrow: "A message starts it",
-    headingStart: "Let's Connect & Create Something",
-    headingHighlight: "Amazing.",
+    headingStart: "Let's Connect & Grow",
+    headingHighlight: "Together.",
     description:
-      "Have an idea, a collaboration in mind, or want to talk about digital marketing and content creation? I'd love to hear from you.",
+      "I'm open to internship opportunities, collaborations, and professional connections. Whether you'd like to talk about technology, share learning opportunities, or connect, I'd love to hear from you.",
     emailButtonLabel: "Email Me",
     whatsappButtonLabel: "WhatsApp",
     formStep: "01 / SAY HELLO",
@@ -346,21 +336,21 @@ export const student: StudentProfile = {
   },
 
   closing: {
-    highlight: "Creativity.",
-    rest: "Strategy. Growth.",
+    highlight: "Curiosity.",
+    rest: "Learning. Growth.",
   },
 
   footer: {
-    tagline: "Crafted with creativity and continuous learning.",
+    tagline: "Built with curiosity and continuous learning.",
   },
 
   seo: {
-    title: "Pallavi Jaiswal | Portfolio",
+    title: "Diveshri Jivtode | Portfolio",
     description:
-      "Meet Pallavi Jaiswal, a Fourth Year B.Tech student at G.H. Raisoni University, Amravati passionate about digital marketing and social media content creation.",
-    ogTitle: "Pallavi Jaiswal | Portfolio",
+      "Meet Diveshri Jivtode, a First Year B.Tech student at JD College of Engineering and Management interested in Web Development, Artificial Intelligence, and Data Analytics with Python.",
+    ogTitle: "Diveshri Jivtode | Portfolio",
     ogDescription:
-      "Fourth Year B.Tech student at G.H. Raisoni University, Amravati exploring digital marketing and social media content creation.",
+      "First Year B.Tech student at JD College of Engineering and Management exploring Web Development, Artificial Intelligence, and Data Analytics with Python.",
   },
 };
 

@@ -495,7 +495,9 @@ function Index() {
                 {student.skillsSection.description}
               </p>
             </div>
-            <div className="interests-grid">
+            <div
+              className={`interests-grid${allSkillGroups.length === 3 ? " interests-grid--three" : ""}`}
+            >
               {allSkillGroups.map((category, idx) => (
                 <SkillCategoryCard
                   key={category.title}
@@ -580,7 +582,7 @@ function Index() {
               </p>
             </div>
             <div
-              className={`programs-grid${student.launchpads.length === 2 ? " programs-grid--two" : ""}`}
+              className={`programs-grid${student.launchpads.length === 1 ? " programs-grid--single" : student.launchpads.length === 2 ? " programs-grid--two" : ""}`}
             >
               {student.launchpads.map((program, idx) => {
                 const ProgramIcon = getIcon(program.icon, Sparkles);
